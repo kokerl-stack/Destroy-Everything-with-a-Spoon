@@ -1,0 +1,10 @@
+run,client,role,seconds,median_frame_ms,p95_frame_ms,worst_frame_ms,receive_Kbps,send_Kbps
+Before,Player2,Dozer,5.566,66.687,67.662,150.621,40.502,21.72
+Before,Player3,Storm,5.5,16.654,17.529,251.552,40.549,17.257
+Before,Player1,Crane,5.55,66.699,67.395,67.753,39.071,20.615
+After - swapped roles,Player3,Dozer,5.5,16.655,17.509,101.127,5.488,1.643
+After - swapped roles,Player1,Crane,5.5,66.718,67.438,67.885,5.382,1.632
+After - swapped roles,Player2,Storm,5.533,66.724,67.61,150.628,6.039,1.032
+After - original roles,Player3,Storm,5.501,16.654,17.956,107.991,6.31,1.059
+After - original roles,Player1,Crane,5.567,66.654,67.97,68.264,5.01,1.685
+After - original roles,Player2,Dozer,5.5,66.691,68.185,153.704,5.556,1.648
